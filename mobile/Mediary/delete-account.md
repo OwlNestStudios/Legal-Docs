@@ -1,16 +1,16 @@
 # Mediary — Delete your account and data
 
-**Last updated: November 29, 2026**
+**Last updated: November 30, 2026**
 
 Mediary is a media diary by OwlNest Studios. Your account is the Unity Player Account you signed in to Mediary with, and your backup is the copy of your diary stored under it. Here is how to delete them.
 
 ## In the app
 
-If your Mediary has **Delete account and backup** in Settings ▸ Account & sync, use it.
+In Mediary, open Settings ▸ Account & sync and tap **Delete account and backup**, then confirm. It deletes your cloud backup and your Mediary player at Unity, then clears your diary from that phone. It needs a connection and shows while you're signed in.
 
 ## By email
 
-If your version doesn't have that, or you can't use the app:
+If you can't use the app (for example, you no longer have the phone):
 
 1. Write to **OwlNestStudios@gmail.com** from the email address you signed in with.
 2. Use the subject **Delete my Mediary account**.
@@ -21,7 +21,7 @@ We delete the cloud backup and the Unity player we can match to your request, an
 
 - **Deleted:** your cloud backup (entries and settings) and your Mediary player at Unity.
 - **Kept by us:** at most a short record that a deletion was done, and your email correspondence with us.
-- **On your phone:** deleting by email doesn't touch your phone. Uninstall Mediary to remove the data there. If you're still signed in on a phone, sign out or uninstall first, so it doesn't upload a new backup.
+- **On your phone:** deleting by email doesn't touch your phone. Uninstall Mediary to remove the data there. If you're still signed in on a phone, sign out or uninstall first, so it doesn't upload a new backup. Deleting in the app also clears the phone.
 - **Data held by other services** (for example Unity's own records, or services you searched through) follows their policies.
 
 ## Your Unity Player Account

@@ -1,6 +1,6 @@
 # Mediary — Privacy Policy
 
-**Last updated: November 29, 2026**
+**Last updated: November 30, 2026**
 
 Mediary is a diary of what you watch, read, play and listen to, made by OwlNest Studios ("we", "us"). This policy explains what the app stores, where it goes, and how to delete it. Mediary has no ads, no advertising IDs and no analytics or crash-reporting tools of its own, and we never sell your data or share it for marketing.
 
@@ -76,8 +76,8 @@ Your diary is kept for as long as you keep it. Nothing in it is deleted automati
 
 - **Deleting an entry** hides it, but the entry, with everything in it, stays in the data file on your phone and, if you're signed in, in your cloud backup, so the deletion can sync. It goes when that data is deleted (below).
 - **Uninstalling** Mediary removes the data from your phone. It doesn't delete your cloud backup or your Unity player.
-- **Delete account and backup:** if your Mediary has **Delete account and backup** in Settings ▸ Account & sync, use it to delete your backup and your account.
-- **Otherwise,** or if you can't use the app, see [Delete your account and data](delete-account.md).
+- **Delete account and backup** in Settings ▸ Account & sync deletes your cloud backup and your Mediary player at Unity, then clears your diary from the phone.
+- **If you can't use the app**, see [Delete your account and data](delete-account.md).
 - **Your Unity Player Account** (the sign-in itself) can be deleted at [player-account.unity.com/delete-account](https://player-account.unity.com/delete-account). Ask us for your backup too.
 
 For data held by the other services above, see their policies.
